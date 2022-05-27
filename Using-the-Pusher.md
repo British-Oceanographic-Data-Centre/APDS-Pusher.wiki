@@ -5,7 +5,7 @@ The user will first install the program using the installation instructions prov
 
 Once installed, the program is ran entirely from the command line, where the user will initialise the program along with the command line options.
 
-The program requires input from the user in two forms, the command line and the configuration file (detailed here: [About the configuration file](https://wiki.ceh.ac.uk/display/BODC/Configuration+File?src=contextnavpagetreemode)) The command line options are the ones which can generally be expected to change in the short term, whereas the configuration file contains data which is not expected to change in the short term.
+The program requires input from the user in two forms, the command line and the configuration file (detailed here: [About the configuration file](https://github.com/British-Oceanographic-Data-Centre/APDS-Pusher/wiki/Creating-the-Configuration-File)) The command line options are the ones which can generally be expected to change in the short term, whereas the configuration file contains data which is not expected to change in the short term.
 
 Command line options
 Deployment ID

@@ -1,7 +1,7 @@
 
 The program remains the same for each user, but will run with different user settings, depending on who is using it.
 
-The user will first install the program using the installation instructions provided In the readme file which can be found here: [Readme](https://github.com/British-Oceanographic-Data-Centre/APDS-Pusher)
+The user will first install the program using the installation instructions provided In the readme file which can be found here: [Readme](https://github.com/British-Oceanographic-Data-Centre/APDS-Pusher/blob/main/README.md)
 
 Once installed, the program is ran entirely from the command line, where the user will initialise the program along with the command line options.
 

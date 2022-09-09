@@ -12,7 +12,7 @@ The client ID is unique to each end user and is provided by BODC, the client ID 
 ### Client Secret (client_id)
 The client Secret is unique to each end user and is provided by BODC, it accompanies the Client ID and is used for authentication.
 
-### audience Scope (auth2_audience)
+### Audience Scope (auth2_audience)
 The name of application to whom we wish to talk to via the oauth2 standard. This will be given to the user.   
 
 ### BODC Archive Url (bodc_archive_url)

@@ -51,18 +51,18 @@ Once the command line options are established, the program can be ran like the e
 
 `bodc-archive-pusher start --deployment-id "123" --data-directory "/data/dep-123" --config-file "/data/config.json" --production --no-dry-run`
 
-The example program run shown above is saying the following
-Run the program with '123' as the deployment id
-The 'start' indicates that we are starting a send of files
-The directory where the glider files are is  "/data/dep-123"
-The config file is located at "/data/config.json"
-The program is sending to the production archive API
-The program is doing a real send of files, not a dry run
+The example program run shown above is saying the following:
+* Run the program with '123' as the deployment id
+* The 'start' indicates that we are starting a send of files
+* The directory where the glider files are is  "/data/dep-123"
+* The config file is located at "/data/config.json"
+* The program is sending to the production archive API
+* The program is doing a real send of files, not a dry run
 
 The user will expect to see an output on the screen which is the authentication step that must be completed before a send of files is attempted. Once the authentication is complete then the program will proceed to the next step. The user will be greeted with 2 pieces of information, and a timeout warning of 900 seconds.
 
-A URL to use for authentication (This is powered by Auth0, and the link will take them to a webpage asking for a verification code)
-A code to use for verification (This code can be copy/pasted and put in the webpage, then they can click 'confirm')
+1. A URL to use for authentication (This is powered by Auth0, and the link will take them to a webpage asking for a verification code)
+2. A code to use for verification (This code can be copy/pasted and put in the webpage, then they can click 'confirm')
 
 The user will then see some information on the screen to verify the running mode of the program. They will be told if a dry run is occurring, and if they are running in a production setting or not.
 The holdings API endpoint is called first which will show how many files are currently in the archive for a particular deployment

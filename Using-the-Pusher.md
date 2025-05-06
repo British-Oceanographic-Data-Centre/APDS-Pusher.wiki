@@ -68,9 +68,11 @@ The user will then see some information on the screen to verify the running mode
 The holdings API endpoint is called first which will show how many files are currently in the archive for a particular deployment
 
 **If not running as a dry run:**
+
 The program will then attempt to send each file, receiving a message before each file send, and after a successful file send. If any errors are encountered then this will also be shown.
 
 **If running as a dry run:**
+
 The program will go through each file in the data directory, check to see if it already exists in the archive and will then indicate to the user that this file would have been sent if not in dry-run mode.
 
 
